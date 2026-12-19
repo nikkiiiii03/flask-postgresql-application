@@ -1,0 +1,14 @@
+# Allow only the public portfolio files.
+/*
+!/.gitignore
+!/README.md
+
+!/docs/
+/docs/*
+!/docs/technical-overview.md
+
+!/diagrams/
+/diagrams/*
+!/diagrams/application-architecture.png
+!/diagrams/database-relationships.png
+!/diagrams/salesperson-workflow.png
