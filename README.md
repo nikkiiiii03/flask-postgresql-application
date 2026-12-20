@@ -3,7 +3,7 @@ output:
   pdf_document: default
   html_document: default
 ---
-# 汽车销售管理系统（SAG）
+# Used Car Sales Console | 汽车销售管理系统（SAG）
 
 [English](#english) | [简体中文](#简体中文) | [繁體中文](#繁體中文)
 
